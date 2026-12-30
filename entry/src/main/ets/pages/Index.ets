@@ -738,11 +738,6 @@ struct Index {
   @Builder
   BoardCell(row: number, col: number) {
     Stack() {
-      Canvas(new CanvasRenderingContext2D(new RenderingContextSettings(true)))
-        .width(this.cellSize)
-        .height(this.cellSize)
-        .onReady(() => { })
-
       // 水平线
       Column() {
         if (row > 0 || row < this.boardSize - 1) {
